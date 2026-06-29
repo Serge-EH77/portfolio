@@ -1,0 +1,27 @@
+# v0 runtime files
+__v0_runtime_loader.js
+__v0_devtools.tsx
+__v0_jsx-dev-runtime.ts
+
+# Common ignores
+node_modules/
+.next/
+.env*.local
+.DS_Store# Node / Next
+node_modules/
+.next/
+out/
+dist/
+build/
+
+# Local env
+.env.local
+.env.*.local
+
+# Editors / OS
+.vscode/
+.DS_Store
+
+# Logs / coverage
+*.log
+coverage/
